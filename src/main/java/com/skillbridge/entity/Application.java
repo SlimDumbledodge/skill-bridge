@@ -20,7 +20,10 @@ public class Application {
     private Long id;
 
     private String message;
+
+    @Enumerated(EnumType.STRING)
     private ApplicationStatus status;
+
     private Double budget;
 
     @ManyToOne
